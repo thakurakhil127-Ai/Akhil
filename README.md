@@ -6,4 +6,24 @@
 - 🚀 Working on Hand Gesture Control System
 - 📚 Learning Signals & Systems
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akhil&show_icons=true)
+### 📊 GitHub Stats
+![Akhil's GitHub stats](https://github-readme-stats.vercel.app/api?username=akhil&show_icons=true&theme=radical)
+
+---
+
+### 🔥 Streak Stats
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=akhil&theme=highcontrast)
+
+---
+
+### 🚀 Top Languages
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akhil&layout=compact&theme=tokyonight)
+
+---
+
+### 🏆 Trophies
+![Trophy](https://github-profile-trophy.vercel.app/?username=akhil&theme=dracula)
+
+---
+
+⭐️ From [Akhil](https://github.com/akhil)
